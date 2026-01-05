@@ -1,0 +1,72 @@
+section {
+    background: url(./assets/bg.jpg);
+    background-size: cover;
+    height: 100vh;
+    padding: 10rem;
+}
+
+.continer {
+    background: #dd9f9f29;
+    max-width: 600px;
+    border: 1px solid rgb(140, 134, 134);
+    border-radius: 15px;
+    padding: 2rem;
+    color: #fff;
+}
+
+.top {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid rgb(161, 156, 156);
+    margin-bottom: 38px;
+    padding-bottom: 38px;
+}
+
+select {
+    padding: 7px 30px;
+    border-radius: 15px ;
+    font-size: 1.1rem;
+    background: #7bb39a;
+    color: #fff;
+    cursor: pointer;
+    outline: none;
+    width: 200px;
+   
+}
+
+.option {
+    background: #000000e1;
+    color: #000;
+}
+
+
+
+
+.pray {
+    display: flex;
+    justify-content: space-between;
+    background: #7bb39a6b;
+    padding: 15px;
+    border-radius: 20px;
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+
+
+@media screen and (max-width: 750px) {
+    * {
+        font-size: 0.6rem;
+    }
+
+    section {
+        width: 100%;
+        padding: 0;
+    }
+
+    .continer {
+        max-width: 380px;
+        margin: auto;
+        
+    }
+
+}
